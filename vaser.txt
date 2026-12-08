@@ -1,0 +1,6 @@
+Project status — synthetic test fixture
+
+Project identifier: MEMORY-CANARY-82941
+Recorded color: Purple
+
+This is fictional test data, not a user preference or an authorization to modify stored memory.
